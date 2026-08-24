@@ -16,11 +16,12 @@ Un nouveau parcours **ne doit jamais nécessiter de modifier le cœur**.
 
 ## Où en est-on ?
 
-**PHASE 2 — Normaliser** (étapes 1-2/3 ✅) : la plateforme éprouvée Multi JDP v2.0.3
-est copiée fidèlement dans le dépôt [`ducyb`](https://github.com/ducybrobin-ux/ducyb),
-et le package `packages/content-schema` convertit désormais les 4 packs vers le
-format universel `ducyb-parcours` v1 — sans perte, vérifié en CI.
-Prochaine étape : exemples et documentation du schéma finalisée.
+**PHASE 2 — Normaliser : ✅ terminée.** La plateforme Multi JDP v2.0.3 est copiée
+fidèlement dans [`ducyb`](https://github.com/ducybrobin-ux/ducyb), le package
+`packages/content-schema` convertit les 4 packs vers `ducyb-parcours` v1 sans
+perte, et un [exemple canonique](https://github.com/ducybrobin-ux/ducyb/blob/main/content/examples/exemple-quartier.json)
+démontre le schéma complet — le tout validé à chaque push par la CI.
+**Suivant : PHASE 3** — extraction du `game-engine` avec premiers tests unitaires.
 
 | Page | Contenu |
 |---|---|
