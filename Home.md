@@ -16,9 +16,11 @@ Un nouveau parcours **ne doit jamais nécessiter de modifier le cœur**.
 
 ## Où en est-on ?
 
-**PHASE 2 — Normaliser** (étape 1/3 ✅) : la plateforme éprouvée Multi JDP v2.0.3
-vient d'être copiée fidèlement dans le dépôt [`ducyb`](https://github.com/ducybrobin-ux/ducyb).
-Prochaine étape : extraction du schéma de contenu universel.
+**PHASE 2 — Normaliser** (étapes 1-2/3 ✅) : la plateforme éprouvée Multi JDP v2.0.3
+est copiée fidèlement dans le dépôt [`ducyb`](https://github.com/ducybrobin-ux/ducyb),
+et le package `packages/content-schema` convertit désormais les 4 packs vers le
+format universel `ducyb-parcours` v1 — sans perte, vérifié en CI.
+Prochaine étape : exemples et documentation du schéma finalisée.
 
 | Page | Contenu |
 |---|---|

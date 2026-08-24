@@ -1,4 +1,4 @@
-# Feuille de route
+﻿# Feuille de route
 
 Source canonique : [docs/ROADMAP.md](https://github.com/ducybrobin-ux/ducyb/blob/main/docs/ROADMAP.md).
 Chaque étape = un livrable vérifiable, une PR reviewable, un critère de non-régression.
@@ -21,8 +21,8 @@ Chaque étape = un livrable vérifiable, une PR reviewable, un critère de non-r
 | # | Étape | Livrable vérifiable | Statut |
 |---|---|---|---|
 | 1 | Copier la plateforme dans `ducyb` | build identique, jeu inchangé | ✅ [journal](https://github.com/ducybrobin-ux/ducyb/blob/main/docs/MIGRATION.md) |
-| 2 | Extraire `packages/content-schema` + convertisseur pack→ducyb | 6 packs existants convertis et validés | 🔵 suivant |
-| 3 | Schéma v1 documenté + exemples `content/examples` | validation CLI + CI | ⚪ |
+| 2 | Extraire `packages/content-schema` + convertisseur pack → ducyb | 4 packs convertis sans perte + validation CI | ✅ fait |
+| 3 | Schéma v1 documenté (DATA_MODEL à jour) + exemples `content/examples` | validation CLI + CI | 🔵 suivant |
 | 4 | Extraire `game-engine` + **premiers tests unitaires** | moteur importable sans DOM | ⚪ |
 | 5 | Extraire `geolocation` + `offline` | modules testés | ⚪ |
 | 6 | `pedagogy-engine` + débriefing | bilan fin de parcours (optionnel) | ⚪ |
