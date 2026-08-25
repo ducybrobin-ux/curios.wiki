@@ -1,4 +1,4 @@
-**DUCYB** — moteur universel de parcours éducatifs
+**Curi🧭s** — moteur universel de parcours éducatifs
 
 - [Accueil](Home)
 - **Projet**

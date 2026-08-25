@@ -1,6 +1,6 @@
 # Architecture cible
 
-Source canonique : [docs/ARCHITECTURE.md](https://github.com/ducybrobin-ux/ducyb/blob/main/docs/ARCHITECTURE.md).
+Source canonique : [docs/ARCHITECTURE.md](https://github.com/ducybrobin-ux/curios/blob/main/docs/ARCHITECTURE.md).
 
 ## Principe directeur
 
@@ -11,7 +11,7 @@ fusion des forks.
 ## Le monorepo cible
 
 ```
-ducyb/
+curios/
 ├─ apps/
 │  ├─ player/        ← app participant (héritier de index.html + app.js)
 │  ├─ dashboard/     ← maître du jeu (héritier de dashboard.html)

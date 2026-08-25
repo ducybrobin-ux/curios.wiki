@@ -1,6 +1,6 @@
-# Héritage — d'où vient DUCYB
+# Héritage — d'où vient Curi🧭s
 
-DUCYB n'est pas un projet parti de zéro : il capitalise sur **six dépôts** et
+Curi🧭s n'est pas un projet parti de zéro : il capitalise sur **six dépôts** et
 plusieurs années d'itérations terrain.
 
 ## La lignée
@@ -12,7 +12,7 @@ plusieurs années d'itérations terrain.
 | 2026 | Multi_JDP = jpd | **Le tournant décisif** : le contenu sort du code (`content/packs/*.json` validés), 4 packs coexistent, éditeur + atelier de bundles. C'est déjà l'embryon du moteur universel |
 | 2026 | [jpd_CEMEAnpdc](https://github.com/ducybrobin-ux/jpd_CEMEAnpdc), [jpd_CdB](https://github.com/ducybrobin-ux/jpd_CdB) | Deux éditions dédiées (CEMÉA NPDC, Cristaux de Balto) — preuves du besoin… et des limites des forks (≈90 % de code dupliqué) |
 
-## Ce que DUCYB en retient
+## Ce que Curi🧭s en retient
 
 1. **Ce qui marche et qu'on garde** : contenu/moteur séparés, offline-first réel,
    serveur local + dashboard + QR, synthèse audio sans assets, générateur validant.
@@ -23,4 +23,4 @@ plusieurs années d'itérations terrain.
 3. **La leçon de méthode** : comprendre → extraire → tester → migrer → supprimer les doublons.
 
 Pendant toute la migration, les dépôts historiques **restent fonctionnels et publiés**
-(Pages, releases, wikis). DUCYB ne casse rien : il absorbe.
+(Pages, releases, wikis). Curi🧭s ne casse rien : il absorbe.

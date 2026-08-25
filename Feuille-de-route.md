@@ -1,6 +1,6 @@
 ﻿# Feuille de route
 
-Source canonique : [docs/ROADMAP.md](https://github.com/ducybrobin-ux/ducyb/blob/main/docs/ROADMAP.md).
+Source canonique : [docs/ROADMAP.md](https://github.com/ducybrobin-ux/curios/blob/main/docs/ROADMAP.md).
 Chaque étape = un livrable vérifiable, une PR reviewable, un critère de non-régression.
 **Interdit : merger deux étapes, ou « refactorer au passage ».**
 
@@ -20,9 +20,9 @@ Chaque étape = un livrable vérifiable, une PR reviewable, un critère de non-r
 
 | # | Étape | Livrable vérifiable | Statut |
 |---|---|---|---|
-| 1 | Copier la plateforme dans `ducyb` | build identique, jeu inchangé | ✅ [journal](https://github.com/ducybrobin-ux/ducyb/blob/main/docs/MIGRATION.md) |
-| 2 | Extraire `packages/content-schema` + convertisseur pack → ducyb | 4 packs convertis sans perte + validation CI | ✅ fait |
-| 3 | Schéma v1 documenté + exemple canonique `content/examples` | validation CLI + CI | ✅ fait ([exemple-quartier](https://github.com/ducybrobin-ux/ducyb/blob/main/content/examples/exemple-quartier.json)) |
+| 1 | Copier la plateforme dans `curios` | build identique, jeu inchangé | ✅ [journal](https://github.com/ducybrobin-ux/curios/blob/main/docs/MIGRATION.md) |
+| 2 | Extraire `packages/content-schema` + convertisseur pack → curios | 4 packs convertis sans perte + validation CI | ✅ fait |
+| 3 | Schéma v1 documenté + exemple canonique `content/examples` | validation CLI + CI | ✅ fait ([exemple-quartier](https://github.com/ducybrobin-ux/curios/blob/main/content/examples/exemple-quartier.json)) |
 | 4 | Extraire `game-engine` + **premiers tests unitaires** | moteur importable sans DOM, 17 tests | ✅ fait |
 | 5 | Extraire `geolocation` + `offline` | modules testés | 🔵 suivant |
 | 6 | `pedagogy-engine` + débriefing | bilan fin de parcours (optionnel) | ⚪ |

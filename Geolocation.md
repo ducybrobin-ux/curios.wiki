@@ -41,7 +41,7 @@ node --test tests/unit/geolocation.test.mjs   # 28 tests
 node tools/smoke-geo.mjs                      # smoke test VM
 ```
 
-## PourquoiGeoMath et pas DUCYB_GEO ?
+## Pourquoi GeoMath et pas DUCYB_GEO ?
 
 Le nom `GeoMath` est court, descriptif (maths de géolocalisation), et
-cohérent avec la convention `DUCYB_ENGINE` pour le moteur de jeu.
+cohérent avec la convention `CURIOS_ENGINE` pour le moteur de jeu.
