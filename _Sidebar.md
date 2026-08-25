@@ -7,3 +7,5 @@
 - **Concevoir**
   - [Architecture cible](Architecture-cible)
   - [Format de parcours](Format-de-parcours)
+- **Packages**
+  - [Geolocation](Geolocation)

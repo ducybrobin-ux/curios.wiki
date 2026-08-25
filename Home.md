@@ -17,9 +17,9 @@ Un nouveau parcours **ne doit jamais nécessiter de modifier le cœur**.
 ## Où en est-on ?
 
 **PHASE 3 — Extraire : 🔵 en cours.** Le moteur de jeu pur (`packages/game-engine`)
-est extrait et testé (17 tests, CI verte). Schéma universel documenté avec
-[exemple canonique](https://github.com/ducybrobin-ux/ducyb/blob/main/content/examples/exemple-quartier.json).
-Suivant : extraction `geolocation` + `offline`.
+est extrait et testé (17 tests, CI verte). `packages/geolocation` extrait (28 tests,
+haversine/bearing/normDeg/cardinal, app.js/compass.js/audio.js consomment GeoMath).
+Suivant : extraction `offline` (service worker → module).
 
 | Page | Contenu |
 |---|---|
@@ -27,6 +27,7 @@ Suivant : extraction `geolocation` + `offline`.
 | [Feuille de route](Feuille-de-route) | Les 7 phases et 12 étapes vérifiables, avec statut |
 | [Architecture cible](Architecture-cible) | Monorepo `apps/` + `packages/`, choix techniques argumentés |
 | [Format de parcours](Format-de-parcours) | Le schéma universel versionné `ducyb-parcours` |
+| [Geolocation](Geolocation) | `packages/geolocation` — les 4 fonctions pures extraites |
 
 ## Documents canoniques (dans le dépôt)
 
