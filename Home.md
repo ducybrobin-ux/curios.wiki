@@ -18,10 +18,10 @@ Un nouveau parcours **ne doit jamais nécessiter de modifier le cœur**.
 
 ## Où en est-on ?
 
-**PHASE 3 — Extraire : 🔵 en cours.** Le moteur de jeu pur (`packages/game-engine`)
-est extrait et testé (17 tests, CI verte). `packages/geolocation` extrait (28 tests,
-haversine/bearing/normDeg/cardinal, app.js/compass.js/audio.js consomment GeoMath).
-Suivant : extraction `offline` (service worker → module).
+**PHASE 3 — Extraire : ✅ terminée.** Le moteur de jeu pur (`packages/game-engine`)
+est extrait et testé (17 tests). `packages/geolocation` extrait (28 tests).
+`packages/offline` extrait (23 tests, service worker → module testable).
+68 tests total, CI verte.
 
 | Page | Contenu |
 |---|---|
@@ -30,6 +30,7 @@ Suivant : extraction `offline` (service worker → module).
 | [Architecture cible](Architecture-cible) | Monorepo `apps/` + `packages/`, choix techniques argumentés |
 | [Format de parcours](Format-de-parcours) | Le schéma universel versionné `curios-parcours` |
 | [Geolocation](Geolocation) | `packages/geolocation` — les 4 fonctions pures extraites |
+| [Offline](Offline) | `packages/offline` — config et stratégies du service worker |
 
 ## Documents canoniques (dans le dépôt)
 

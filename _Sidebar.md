@@ -1,4 +1,4 @@
-**Curi🧭s** — moteur universel de parcours éducatifs
+**Curi🧭s** — Créez des expériences qui font apprendre
 
 - [Accueil](Home)
 - **Projet**
@@ -9,3 +9,4 @@
   - [Format de parcours](Format-de-parcours)
 - **Packages**
   - [Geolocation](Geolocation)
+  - [Offline](Offline)
